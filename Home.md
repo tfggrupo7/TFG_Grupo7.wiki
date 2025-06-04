@@ -1,1 +1,1 @@
-Welcome to the TFG_Grupo7 wiki!
+[ModalComponent](https://github.com/tfggrupo7/TFG_Grupo7/wiki/Uso-ModalComponent)
