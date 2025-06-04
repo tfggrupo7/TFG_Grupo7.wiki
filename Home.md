@@ -3,7 +3,7 @@
 Aquí encontrarás la documentación del proyecto.
 
 ## BACKEND
-- [Como empezar](Inicio backend)
+- [Como empezar](https://github.com/tfggrupo7/TFG_Grupo7/wiki/Inicio-backend)
 
 ## Componentes
 
