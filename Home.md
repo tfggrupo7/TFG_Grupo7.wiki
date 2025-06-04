@@ -3,7 +3,7 @@
 Aquí encontrarás la documentación del proyecto.
 
 ## BACKEND
-- [Como empezar] (Inicio backend)
+- [Como empezar](Inicio backend)
 
 ## Componentes
 
