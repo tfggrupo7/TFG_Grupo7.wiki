@@ -8,3 +8,4 @@ Aquí encontrarás la documentación del proyecto.
 ## Componentes
 
 - [Modal Component](ModalComponent)
+- [Spinner Component](Spinner component)
