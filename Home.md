@@ -8,4 +8,4 @@ Aquí encontrarás la documentación del proyecto.
 ## Componentes
 
 - [Modal Component](ModalComponent)
-- [Spinner Component](Spinner component)
+- [Spinner Component](https://github.com/tfggrupo7/TFG_Grupo7/wiki/Spinner-component)
