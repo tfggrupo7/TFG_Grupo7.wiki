@@ -1,66 +1,119 @@
-**Install the dependencies:**
+# ChefDesk
 
-```bash
-npm install
+<p align="center">
+  <img src="FRONTEND/public/icons/icon-192x192.png" alt="ChefDesk Logo" width="120" height="120">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Angular-19-red?logo=angular" alt="Angular">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-38bdf8?logo=tailwindcss" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Node.js-20.x-green?logo=node.js" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express.js-4.x-black?logo=express" alt="Express.js">
+  <img src="https://img.shields.io/badge/SQLite-3-blue?logo=sqlite" alt="SQLite">
+  <img src="https://img.shields.io/badge/PWA-yes-blueviolet?logo=pwa" alt="PWA">
+  <img src="https://img.shields.io/badge/JWT-Auth-orange?logo=jsonwebtokens" alt="JWT">
+</p>
+
+## Descripción
+ChefDesk es una plataforma web todo-en-uno para la gestión eficiente de cocinas profesionales. Permite administrar inventario, personal, turnos, finanzas y mucho más, facilitando la digitalización y optimización de los procesos en restaurantes y negocios gastronómicos.
+
+---
+
+## Tecnologías Utilizadas
+
+### Backend
+- **Node.js** y **Express.js**: Servidor y API REST.
+- **Base de datos**: SQLite (archivos `.sqlite`, `.db`).
+- **JWT**: Autenticación y autorización.
+- **Módulos propios**: Controladores, modelos, rutas y middlewares para la gestión de usuarios, empleados, inventario, menús, pedidos, roles, tareas, etc.
+
+### Frontend
+- **Angular 19**: Framework principal para la SPA.
+- **Tailwind CSS**: Estilizado moderno y utilidades CSS.
+- **PWA**: Soporte para Aplicación Web Progresiva (manifest, service worker, iconos).
+- **ngx-sonner**: Notificaciones.
+
+---
+
+## Estructura del Proyecto
+
+```
+BACKEND/
+  src/
+    controllers/   # Lógica de negocio y endpoints
+    models/        # Modelos de datos
+    routes/        # Rutas de la API
+    middleware/    # Middlewares de autenticación y validación
+    config/        # Configuración de la base de datos
+    helper/        # Funciones auxiliares
+    images/        # Imágenes del sistema
+  app.js           # Punto de entrada del backend
+  package.json     # Dependencias y scripts
+
+FRONTEND/
+  src/
+    app/           # Componentes, páginas, servicios y rutas
+    assets/        # Imágenes y recursos estáticos
+    styles.css     # Estilos globales
+  public/
+    manifest.webmanifest  # Manifest PWA
+    icons/                # Iconos PWA
+  package.json     # Dependencias y scripts
+  angular.json     # Configuración Angular
 ```
 
-### Environment Configuration
+---
 
-Create a `.env` file in the root of the project and configure your environment
-variables. An example `.env` file might look like this:
+## Cómo ejecutar el proyecto
 
-```
-PORT=3000
-```
+### Backend
+1. Ve a la carpeta `BACKEND`:
+   ```sh
+   cd BACKEND
+   ```
+2. Instala las dependencias:
+   ```sh
+   npm install
+   ```
+3. Inicia el servidor:
+   ```sh
+   npm start
+   ```
+   El backend estará disponible normalmente en `http://localhost:3000`.
 
-### Running the Application
+### Frontend
+1. Ve a la carpeta `FRONTEND`:
+   ```sh
+   cd FRONTEND
+   ```
+2. Instala las dependencias:
+   ```sh
+   npm install
+   ```
+3. Inicia la aplicación Angular:
+   ```sh
+   npm start
+   ```
+   La aplicación estará disponible en `http://localhost:4200`.
 
-#### Start the server
-
-Start the server by running:
-
-```bash
-npm start
-```
-
-The server will start and listen on the port defined in your `.env` file, or
-default to port 3000 if not specified.
-
-
-#### Database Setup
-
-Cargar en MySQL Workbench el fichero ChefDeskBD.sql que se encuentra en la carpeta BACKEND.
-
-Ejecutamos npm install en la consola , siempre dentro de la carpeta BACKEND , para instalar las dependencias
-y despues ejecutamos el comando npm run dev para iniciar el servidor.
+#### PWA
+- Puedes instalar la app como PWA desde el navegador.
+- El manifiesto y los iconos están en `public/`.
 
 
-Creacion del FICHERO ENV
+---
 
-PORT=3000
+## Integrantes del Proyecto
+- Bartolomé Miranda, Laura
+- Donoso Escalona, David
+- González Parra, Francisco
+- Ibañez Escribano, César
+- Mesa Gonzalez, Marcos
+- Moreno Vaz, Gilson Jorge
+- Pérez Mateos, Carlos
+- Rodríguez Hernández, Himar
+- Sendino Sanz, Rodrigo
 
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=1234/root o tu constraseña de mySQL
-DB_NAME=restaurante
-DB_PORT=3306
+---
 
-JWT_SECRET=Master25
-
-#### Development mode
-
-To start the server in development mode with `nodemon`, which will automatically
-restart the server on file changes, run:
-
-```bash
-npm run dev
-```
-
-### Available Scripts
-
-- **start**: Runs `node index.js` to start the server.
-- **dev**: Runs `nodemon index.js` to start the server in development mode with
-  automatic restarts on file changes.
-- **generate**: Runs `express generate` to create any resource inside your
-  project. The actions available are "model", "controller", "route", "all"
-- **config**: Runs `express config` to config the date of your project.
+¡Gracias por usar ChefDesk!
