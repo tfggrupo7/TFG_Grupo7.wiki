@@ -70,9 +70,11 @@ Cuando el modal debe mostrar un formulario u otro componente con su propia lógi
 ### Ejemplo:
 
 ```html
-<app-modal [showBtns]="false" (closeEvent)="closeModal()" *ngIf="modalVisible">
+@if(modalVisible){
+<app-modal [showBtns]="false" (closeEvent)="closeModal()">
   <app-user-form (submit)="handleSubmit($event)" (cancel)="closeModal()"></app-user-form>
 </app-modal>
+}
 ```
 
 Donde `app-user-form` es un componente con botones propios y lógica independiente.
